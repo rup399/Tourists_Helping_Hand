@@ -1,0 +1,108 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+
+<h1>Welcome To {{ places.place_name }}</h1><br>
+
+  <p class="p1">{{ places.description }}</p>
+  <div class="c1">
+    <div class="d-flex justify-content-between align-items-center">
+      <div class="btn-r">
+        <h5>location</h5>
+      </div><br><br>
+    </div>
+    <div class="d-flex justify-content-between align-items-center">
+      <div class="btn-r">
+        <h5>{{ places.location }}</h5>
+      </div><br><br>
+    </div>
+    
+  </div>
+
+
+  <div class="album py-5 bg-light">
+    <div class="container">
+
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-md-2 g-2">
+
+        {% if places.place_pictures1 %}
+        <div class="comb">
+          <div class="card shadow-sm">
+            <img src="{{ places.place_pictures1.url }}" width="100%" height="350" role="img">
+
+          </div>
+        </div>
+        {% endif %}
+
+        {% if places.place_pictures2 %}
+        <div class="comb">
+          <div class="card shadow-sm">
+            <img src="{{ places.place_pictures2.url }}" width="100%" height="350" role="img">
+
+          </div>
+        </div>
+        {% endif %}
+
+        {% if places.place_pictures3 %}
+        <div class="comb">
+          <div class="card shadow-sm">
+            <img src="{{ places.place_pictures3.url }}" width="100%" height="350" role="img">
+
+          </div>
+        </div>
+        {% endif %}
+
+        {% if places.place_pictures4 %}
+        <div class="comb">
+          <div class="card shadow-sm">
+            <img src="{{ places.place_pictures4.url }}" width="100%" height="350" role="img">
+
+          </div>
+        </div>
+        {% endif %}
+
+        {% if places.place_pictures5 %}
+        <div class="comb">
+          <div class="card shadow-sm">
+            <img src="{{ places.place_pictures5.url }}" width="100%" height="350" role="img">
+
+          </div>
+        </div>
+        {% endif %}
+
+        {% if places.place_pictures6 %}
+        <div class="comb">
+          <div class="card shadow-sm">
+            <img src="{{ places.place_pictures6.url }}" width="100%" height="350" role="img">
+
+          </div>
+        </div>
+        {% endif %}
+
+        {% if places.place_pictures7 %}
+        <div class="comb">
+          <div class="card shadow-sm">
+            <img src="{{ places.place_pictures7.url }}" width="100%" height="350" role="img">
+
+          </div>
+        </div>
+        {% endif %}
+
+        {% if places.place_pictures8 %}
+        <div class="comb">
+          <div class="card shadow-sm">
+            <img src="{{ places.place_pictures8.url }}" width="100%" height="350" role="img">
+
+          </div>
+        </div>
+        {% endif %}
+
+       
+      </div>
+    </div>
+  </div>
+
+
+</body>
+
+{% endblock  %}

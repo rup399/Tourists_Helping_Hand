@@ -1,0 +1,121 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+
+<body>
+  
+  <h1>Welcome To {{ hotel.hotel_name }}</h1><br>
+
+  <p class="p1">{{ hotel.description }}</p>
+  <div class="c1">
+    <div class="d-flex justify-content-between align-items-center">
+      <h5>check-in time:</h5>
+      <div class="btn-r">
+        <h5>location</h5>
+      </div><br><br>
+    </div>
+    <div class="d-flex justify-content-between align-items-center">
+      <h5>{{ hotel.check_in_time }}</h5>
+      <div class="btn-r">
+        <h5>{{ hotel.location }}</h5>
+      </div><br><br>
+    </div>
+    <div class="d-flex justify-content-between align-items-center">
+      <h5>check-out time:</h5>
+      <div class="btn-r">
+        <h5>contact</h5>
+      </div><br><br>
+    </div>
+    <div class="d-flex justify-content-between align-items-center">
+      <h5>{{ hotel.check_out_time }}</h5>
+      <div class="btn-r">
+        <h5>{{ hotel.contact1 }}</h5>
+      </div><br><br>
+    </div>
+  </div>
+  <div class="album py-5 bg-light">
+    <div class="container">
+
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-md-2 g-2">
+
+        {% if hotel.hotel_pictures1 %}
+        <div class="comb">
+          <div class="card shadow-sm">
+            <img src="{{ hotel.hotel_pictures1.url }}" width="100%" height="350" role="img">
+
+          </div>
+        </div>
+        {% endif %}
+
+        {% if hotel.hotel_pictures2 %}
+        <div class="comb">
+          <div class="card shadow-sm">
+            <img src="{{ hotel.hotel_pictures2.url }}" width="100%" height="350" role="img">
+
+          </div>
+        </div>
+        {% endif %}
+
+        {% if hotel.hotel_pictures3 %}
+        <div class="comb">
+          <div class="card shadow-sm">
+            <img src="{{ hotel.hotel_pictures3.url }}" width="100%" height="350" role="img">
+
+          </div>
+        </div>
+        {% endif %}
+
+        {% if hotel.hotel_pictures4 %}
+        <div class="comb">
+          <div class="card shadow-sm">
+            <img src="{{ hotel.hotel_pictures4.url }}" width="100%" height="350" role="img">
+
+          </div>
+        </div>
+        {% endif %}
+
+        {% if hotel.hotel_pictures5 %}
+        <div class="comb">
+          <div class="card shadow-sm">
+            <img src="{{ hotel.hotel_pictures5.url }}" width="100%" height="350" role="img">
+
+          </div>
+        </div>
+        {% endif %}
+
+        {% if hotel.hotel_pictures6 %}
+        <div class="comb">
+          <div class="card shadow-sm">
+            <img src="{{ hotel.hotel_pictures6.url }}" width="100%" height="350" role="img">
+
+          </div>
+        </div>
+        {% endif %}
+
+        {% if hotel.hotel_pictures7 %}
+        <div class="comb">
+          <div class="card shadow-sm">
+            <img src="{{ hotel.hotel_pictures7.url }}" width="100%" height="350" role="img">
+
+          </div>
+        </div>
+        {% endif %}
+
+        {% if hotel.hotel_pictures8 %}
+        <div class="comb">
+          <div class="card shadow-sm">
+            <img src="{{ hotel.hotel_pictures8.url }}" width="100%" height="350" role="img">
+
+          </div>
+        </div>
+        {% endif %}
+        
+       
+      </div>
+    </div>
+  </div>
+
+  
+</body>
+
+{% endblock  %}

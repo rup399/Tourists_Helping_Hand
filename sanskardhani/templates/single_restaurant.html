@@ -1,0 +1,121 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+
+<body>
+  
+  <h1>Welcome To {{ restaurant.restaurant_name }}</h1><br>
+
+  <p class="p1">{{ restaurant.description }}</p>
+  <div class="c1">
+    <div class="d-flex justify-content-between align-items-center">
+      <h5>opening time:</h5>
+      <div class="btn-r">
+        <h5>location</h5>
+      </div><br><br>
+    </div>
+    <div class="d-flex justify-content-between align-items-center">
+      <h5>{{ restaurant.opening_time }}</h5>
+      <div class="btn-r">
+        <h5>{{ restaurant.location }}</h5>
+      </div><br><br>
+    </div>
+    <div class="d-flex justify-content-between align-items-center">
+      <h5>closing time:</h5>
+      <div class="btn-r">
+        <h5>contact</h5>
+      </div><br><br>
+    </div>
+    <div class="d-flex justify-content-between align-items-center">
+      <h5>{{ restaurant.closing_time }}</h5>
+      <div class="btn-r">
+        <h5>{{ restaurant.contact }}</h5>
+      </div><br><br>
+    </div>
+  </div>
+  <div class="album py-5 bg-light">
+    <div class="container">
+
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-md-2 g-2">
+
+        {% if restaurant.restaurant_pictures1 %}
+        <div class="comb">
+          <div class="card shadow-sm">
+            <img src="{{ restaurant.restaurant_pictures1.url }}" width="100%" height="350" role="img">
+
+          </div>
+        </div>
+        {% endif %}
+
+        {% if restaurant.restaurant_pictures2 %}
+        <div class="comb">
+          <div class="card shadow-sm">
+            <img src="{{ restaurant.restaurant_pictures2.url }}" width="100%" height="350" role="img">
+
+          </div>
+        </div>
+        {% endif %}
+
+        {% if restaurant.restaurant_pictures3 %}
+        <div class="comb">
+          <div class="card shadow-sm">
+            <img src="{{ restaurant.restaurant_pictures3.url }}" width="100%" height="350" role="img">
+
+          </div>
+        </div>
+        {% endif %}
+
+        {% if restaurant.restaurant_pictures4 %}
+        <div class="comb">
+          <div class="card shadow-sm">
+            <img src="{{ restaurant.restaurant_pictures4.url }}" width="100%" height="350" role="img">
+
+          </div>
+        </div>
+        {% endif %}
+
+        {% if restaurant.restaurant_pictures5 %}
+        <div class="comb">
+          <div class="card shadow-sm">
+            <img src="{{ restaurant.restaurant_pictures5.url }}" width="100%" height="350" role="img">
+
+          </div>
+        </div>
+        {% endif %}
+
+        {% if restaurant.restaurant_pictures6 %}
+        <div class="comb">
+          <div class="card shadow-sm">
+            <img src="{{ restaurant.restaurant_pictures6.url }}" width="100%" height="350" role="img">
+
+          </div>
+        </div>
+        {% endif %}
+
+        {% if restaurant.restaurant_pictures7 %}
+        <div class="comb">
+          <div class="card shadow-sm">
+            <img src="{{ restaurant.restaurant_pictures7.url }}" width="100%" height="350" role="img">
+
+          </div>
+        </div>
+        {% endif %}
+
+        {% if restaurant.restaurant_pictures8 %}
+        <div class="comb">
+          <div class="card shadow-sm">
+            <img src="{{ restaurant.restaurant_pictures8.url }}" width="100%" height="350" role="img">
+
+          </div>
+        </div>
+        {% endif %}
+        
+       
+      </div>
+    </div>
+  </div>
+
+  
+</body>
+
+{% endblock  %}
